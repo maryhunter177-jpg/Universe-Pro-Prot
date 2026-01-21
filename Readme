@@ -1,0 +1,33 @@
+# 🌌 Universe-Pro | Gaming Clan Hub
+
+![Universe-Pro Logo](https://raw.githubusercontent.com/maryhunter177-jpg/Universe-Pro-Prot-tipo/main/public/logo.png)
+
+> **Status do Projeto:** 🚧 Em Desenvolvimento (Protótipo High-Fidelity)
+
+O **Universe-Pro** é uma plataforma completa desenvolvida para um clã de gaming competitivo. O projeto une uma interface ultra-moderna (focada na experiência do usuário gamer) com um backend robusto para gestão de membros, recrutamento e loja oficial.
+
+---
+
+## 🚀 Funcionalidades Atuais
+
+- **Landing Page Imersiva:** Design futurista com efeitos de neon e transparências.
+- **Sistema de Login Integrado:** Fluxo de autenticação preparado para distinguir usuários comuns de administradores.
+- **Painel Administrativo:** Interface dedicada para gestão de conteúdos, membros e estatísticas do clã.
+- **Loja & Carrinho:** Protótipo de e-commerce com sistema de aviso de manutenção dinâmico.
+- **Módulos em Breve:** Gerenciamento de calendário de torneios e sistema de recrutamento automatizado.
+
+## 🛠️ Tecnologias Utilizadas
+
+O projeto utiliza a **Stack MERN** para garantir performance e escalabilidade:
+
+* **Frontend:** React.js com Tailwind CSS (Estilização de alto nível).
+* **Backend:** Node.js & Express (API REST).
+* **Banco de Dados:** MongoDB Atlas (Armazenamento NoSQL).
+* **Hospedagem:** Vercel (Frontend) e Render (Backend).
+
+## 📂 Estrutura do Repositório
+
+```text
+├── frontend/        # Interface React e componentes UI
+├── backend/         # Servidor Node.js e modelos do MongoDB
+└── public/          # Ativos visuais e logos
